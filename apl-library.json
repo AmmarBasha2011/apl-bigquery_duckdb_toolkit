@@ -1,0 +1,20 @@
+{
+  "name": "bigquery_duckdb_toolkit",
+  "package": "bigquery_duckdb_toolkit",
+  "version": "1.0.0",
+  "title": "مكتبة bigquery_duckdb_toolkit — مكتبة bigquery_duckdb_toolkit للغة APL للغة APL",
+  "description": "مكتبة bigquery_duckdb_toolkit للغة APL. كلمات عربية للغة APL تلف حزمة bigquery_duckdb_toolkit.",
+  "entry": "bigquery_duckdb_toolkit_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bigquery_duckdb_toolkit"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bigquery_duckdb_toolkit"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bigquery_duckdb_toolkit"
+}
