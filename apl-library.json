@@ -3,7 +3,7 @@
  "package": "bigquery_duckdb_toolkit",
  "version": "1.0.0",
  "title": "مكتبة bigquery_duckdb_toolkit للغة APL",
- "description": "مكتبة bigquery_duckdb_toolkit للغة APL. كلمات عربية للغة APL تلف حزمة bigquery_duckdb_toolkit.",
+ "description": "التعامل مع بيانات BigQuery عبر DuckDB بأسماء عربية: تحميل الجداول وتحديد عمود التقسيم.",
  "entry": "bigquery_duckdb_toolkit_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
